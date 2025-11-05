@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Aqua Splash Water Park & Resort</title>
+      <link rel="stylesheet" href="fonts/material-icon/css/material-design-iconic-font.min.css">
+      <link rel="stylesheet" href="css/style.css">
+	  
+	  <link rel="shortcut icon" href="images/logo.png">
+   </head>
+   <body>
+      <div class="main2"> 
+         <div class="container container2"> 	
+			<img src="images/logo.png">
+         </div>
+      </div>
+      <div class="main"> 
+         <div class="container">   
+			   <div class="steps clearfix">
+				  <ul role="tablist">
+					 <li role="tab" class="first done">
+						<a href="index.php"> 
+						   <div class="title"><span class="number">1</span>
+							  <span class="title_text">TICKETS</span>
+						   </div>
+						</a>
+					 </li>
+					 <li role="tab" class="current">
+						<a href="step2.php">  
+						   <div class="title"><span class="number">2</span>
+							  <span class="title_text">YOUR DETAILS</span>
+						   </div>
+						</a>
+					 </li>
+					 <li role="tab" class="disabled">
+						<a class="cursordefault">
+						   <div class="title"><span class="number">3</span>
+							  <span class="title_text">REVIEW ORDER</span>
+						   </div>
+						</a>
+					 </li>
+					 <li role="tab" class="disabled">
+						<a class="cursordefault">
+						   <div class="title"><span class="number">4</span>
+							  <span class="title_text">PAYMENY</span>
+						   </div>
+						</a>
+					 </li>
+					 <li role="tab" class="disabled last">
+						<a class="cursordefault">
+						   <div class="title"><span class="number">5</span>
+							  <span class="title_text">SUMMARY</span>
+						   </div>
+						</a>
+					 </li>
+				  </ul>
+			   </div>
+			   <div class="content clearfix">
+				  
+				  <fieldset class="body current padding-top30 padding-bottom30">
+					 <div class="fieldset-content">
+					 
+						<div class="fieldset-content">
+						   <div class="form-group">
+							  <label for="full_name" class="form-label">Full name</label>
+							  <input type="text" name="full_name" id="full_name" placeholder="Enter Full Name">
+						   </div>
+						   <div class="form-group">
+							  <label for="full_name" class="form-label">Email ID</label>
+							  <input type="email" name="email_id" id="email_id" placeholder="Enter Email ID">
+						   </div>
+						   <div class="form-group">
+							  <label for="full_name" class="form-label">Mobile No</label>
+							  <input type="number" name="mobile_no" id="mobile_no" placeholder="Enter Mobile No">
+						   </div>  
+						   <div class="form-group">
+								<label for="expiry_date">&nbsp;</label>
+								<!-- <input type="submit" name="submit" class="showhid2 showhid3" value="CONTINUE TO REVIEW ORDER"> -->
+								<a href="step3.html" class="showhid2 showhid3">CONTINUE TO REVIEW ORDER</a>
+							</div>
+						    
+						</div>
+						
+						 
+					 </div>
+					 
+				  </fieldset>
+				  
+			   </div>  
+         </div>
+      </div> 
+	  
+	  
+		  
+	  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+	  <link rel="stylesheet" href="/resources/demos/style.css">
+	  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+	  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+	  <script>
+	  $(function() {
+		$("#datepicker" ).datepicker({ 
+			minDate: 0,
+			dateFormat: 'dd-mm-yy'
+		});
+		$("#datepicker").datepicker("setDate", new Date());
+	  });
+	  </script>
+	  
+      <!-- <script src="vendor/jquery/jquery.min.js"></script> -->
+      <script src="vendor/jquery-validation/dist/jquery.validate.min.js"></script>
+      <script src="vendor/jquery-validation/dist/additional-methods.min.js"></script>
+      <script src="vendor/jquery-steps/jquery.steps.min.js"></script>
+      <script src="vendor/minimalist-picker/dobpicker.js"></script>
+      <script src="vendor/jquery.pwstrength/jquery.pwstrength.js"></script>
+      <script src="js/main.js"></script>
+      <script src="js/rocket-loader.min.js"></script>
+
+	  
+   </body>
+</html>

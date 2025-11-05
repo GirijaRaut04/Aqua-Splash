@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Aqua Splash Water Park & Resort</title>
+	<link rel="stylesheet" href="fonts/material-icon/css/material-design-iconic-font.min.css">
+	<link rel="stylesheet" href="css/style.css">
+
+	<link rel="shortcut icon" href="images/logo.png">
+
+	<script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+	<script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+
+	<style>
+		.hidden1 {
+			display: none;
+		}
+
+		.hidden2 {
+			display: none;
+		}
+	</style>
+
+</head>
+
+<body>
+	<div class="main2">
+		<div class="container container2">
+			<img src="images/logo.png">
+		</div>
+	</div>
+	<div class="main">
+		<div class="container">
+			<div class="steps clearfix">
+				<ul role="tablist">
+					<li role="tab" class="first current">
+						<a href="index.php">
+							<div class="title"><span class="number">1</span>
+								<span class="title_text">TICKETS</span>
+							</div>
+						</a>
+					</li>
+					<li role="tab" class="disabled">
+						<a class="cursordefault">
+							<div class="title"><span class="number">2</span>
+								<span class="title_text">YOUR DETAILS</span>
+							</div>
+						</a>
+					</li>
+					<li role="tab" class="disabled">
+						<a class="cursordefault">
+							<div class="title"><span class="number">3</span>
+								<span class="title_text">REVIEW ORDER</span>
+							</div>
+						</a>
+					</li>
+					<li role="tab" class="disabled">
+						<a class="cursordefault">
+							<div class="title"><span class="number">4</span>
+								<span class="title_text">PAYMENY</span>
+							</div>
+						</a>
+					</li>
+					<li role="tab" class="disabled last">
+						<a class="cursordefault">
+							<div class="title"><span class="number">5</span>
+								<span class="title_text">SUMMARY</span>
+							</div>
+						</a>
+					</li>
+				</ul>
+			</div>
+			<div class="content clearfix">
+
+
+				<div class="show_ticket_outer2">
+					<p>
+						<span style="padding-right:15px;">Date:</span>
+						<input type="text" name="ticket_date" id="datepicker" class="smallDateTextbox" autocomplete="off">
+						<input type="submit" name="submit" class="showhid2" value="Continue">
+					</p>
+
+				</div>
+
+				<fieldset role="tabpanel" class="body current padding-top30 padding-bottom30">
+					<div class="fieldset-content">
+
+
+
+						<div class="show_ticket_outer">
+							<div class="fullwidth">
+								<div id="ticket_img">
+									<img
+										src="https://book.adlabsimagica.com/sites/default/files/styles/thumbnail_ticket/public/multi-park-logo_0.png?itok=3d5lvVcX">
+								</div>
+								<div class="title-des">
+									<div id="ticket_title">THEME PARK + HOUSE OF STARS + EYELUSION + GLOWMAGICA + FOOD</div>
+									<div id="ticket_decripttion">
+										<p>Add Rs. 400 to Theme Park Regular Ticket & get access to House of Stars, Eyelusion & Glowmagica.
+											Also includes Rs. 399 worth Food and Merchandise voucher. Enhance your experience and Save Big
+											with Multi-Park combo</p>
+									</div>
+								</div>
+								<div class="select_btn">
+									<!-- <a href="step2.html" role="menuitem" class="showhide">BOOK</a>  -->
+									<button class="showhide showButton1 show1">SHOW</button>
+									<button class="showhide hideButton1 hidden1">HIDE</button>
+								</div>
+							</div>
+							<div class="hidden1 ticket-data">
+								<div class="sp-quantity">
+
+									<div class="passenger_line">
+										<div class="passenger_type adult">
+											<h1>Adult<b>(Above 12 Years)</b><span class="w-line"></span></h1>
+										</div>
+										<div class="cost_pto"><span class="cost_per_ticket">149.00</span>&nbsp;INR</div>
+										<div class="total_amt"><span class="total_cost">149.00</span>&nbsp;INR</div>
+
+
+										<!-- Change the `data-field` of buttons and `name` of input field's for multiple plus minus buttons-->
+										<div class="input-group plus-minus-input">
+											<div class="input-group-button right-align">
+												<button type="button" class="button hollow circle" data-quantity="minus" data-field="quantity">
+													- </button>
+											</div>
+											<input class="input-group-field" type="number" name="quantity" value="0">
+											<div class="input-group-button left-align">
+												<button type="button" class="button hollow circle" data-quantity="plus" data-field="quantity"> +
+												</button>
+											</div>
+										</div>
+										<script>
+											jQuery(document).ready(function () {
+												// This button will increment the value
+												$('[data-quantity="plus"]').click(function (e) {
+													// Stop acting like a button
+													e.preventDefault();
+													// Get the field name
+													fieldName = $(this).attr('data-field');
+													// Get its current value
+													var currentVal = parseInt($('input[name=' + fieldName + ']').val());
+													// If is not undefined
+													if (!isNaN(currentVal)) {
+														// Increment
+														$('input[name=' + fieldName + ']').val(currentVal + 1);
+													} else {
+														// Otherwise put a 0 there
+														$('input[name=' + fieldName + ']').val(0);
+													}
+												});
+												// This button will decrement the value till 0
+												$('[data-quantity="minus"]').click(function (e) {
+													// Stop acting like a button
+													e.preventDefault();
+													// Get the field name
+													fieldName = $(this).attr('data-field');
+													// Get its current value
+													var currentVal = parseInt($('input[name=' + fieldName + ']').val());
+													// If it isn't undefined or its greater than 0
+													if (!isNaN(currentVal) && currentVal > 0) {
+														// Decrement one
+														$('input[name=' + fieldName + ']').val(currentVal - 1);
+													} else {
+														// Otherwise put a 0 there
+														$('input[name=' + fieldName + ']').val(0);
+													}
+												});
+											}); 
+										</script>
+
+									</div>
+
+									<div class="passenger_line">
+										<div class="passenger_type adult">
+											<h1>Adult<b>(Above 12 Years)</b><span class="w-line"></span></h1>
+										</div>
+										<div class="cost_pto"><span class="cost_per_ticket">149.00</span>&nbsp;INR</div>
+										<div class="total_amt"><span class="total_cost">149.00</span>&nbsp;INR</div>
+
+
+										<!-- Change the `data-field` of buttons and `name` of input field's for multiple plus minus buttons-->
+										<div class="input-group plus-minus-input">
+											<div class="input-group-button right-align">
+												<button type="button" class="button hollow circle" data-quantity="minus2"
+													data-field="quantity2">
+													-
+												</button>
+											</div>
+											<input class="input-group-field" type="number" name="quantity2" value="0">
+											<div class="input-group-button left-align">
+												<button type="button" class="button hollow circle" data-quantity="plus2" data-field="quantity2">
+													+
+												</button>
+											</div>
+										</div>
+										<script>
+											jQuery(document).ready(function () {
+												// This button will increment the value
+												$('[data-quantity="plus2"]').click(function (e) {
+													// Stop acting like a button
+													e.preventDefault();
+													// Get the field name
+													fieldName = $(this).attr('data-field');
+													// Get its current value
+													var currentVal = parseInt($('input[name=' + fieldName + ']').val());
+													// If is not undefined
+													if (!isNaN(currentVal)) {
+														// Increment
+														$('input[name=' + fieldName + ']').val(currentVal + 1);
+													} else {
+														// Otherwise put a 0 there
+														$('input[name=' + fieldName + ']').val(0);
+													}
+												});
+												// This button will decrement the value till 0
+												$('[data-quantity="minus2"]').click(function (e) {
+													// Stop acting like a button
+													e.preventDefault();
+													// Get the field name
+													fieldName = $(this).attr('data-field');
+													// Get its current value
+													var currentVal = parseInt($('input[name=' + fieldName + ']').val());
+													// If it isn't undefined or its greater than 0
+													if (!isNaN(currentVal) && currentVal > 0) {
+														// Decrement one
+														$('input[name=' + fieldName + ']').val(currentVal - 1);
+													} else {
+														// Otherwise put a 0 there
+														$('input[name=' + fieldName + ']').val(0);
+													}
+												});
+											}); 
+										</script>
+									</div>
+
+
+								</div>
+
+								<div class="totalcost" id="totalcost_8204">
+									Sub total :
+									<div class="tm"><span class="total_cost">149.00</span>&nbsp;INR</div>
+									<span class="service_tax_message">Plus taxes as applicable.</span>
+								</div>
+								<button name="add_cart" value="Add to cart" type="button" class="showhid2 add-to-cart-class">Add to
+									cart</button>
+							</div>
+
+							<script type="text/javascript">
+								$(function () {
+									$('.showButton1').click(function () {
+										$('.hidden1').show();
+										$('.show1').hide();
+									});
+									$('.hideButton1').click(function () {
+										$('.hidden1').hide();
+										$('.show1').show();
+									});
+								});  
+							</script>
+
+						</div>
+
+						<div class="show_ticket_outer">
+							<div class="fullwidth">
+								<div id="ticket_img">
+									<img
+										src="https://book.adlabsimagica.com/sites/default/files/styles/thumbnail_ticket/public/bye%20bye_5.png?itok=U7zNAnQu">
+								</div>
+								<div class="title-des">
+									<div id="ticket_title">BYE BYE EXAMS (TICKET + MEAL VOUCHER)</div>
+									<div id="ticket_decripttion">
+										<p>Includes unlimited access to all rides and attraction + Meal voucher worth Rs. 300. Exclusively
+											for students! Flash your hall ticket to avail entry.</p>
+									</div>
+								</div>
+								<div class="select_btn">
+									<!-- <a href="step2.html" role="menuitem" class="showhide">BOOK</a>  -->
+									<button class="showhide showButton2 show2">SHOW</button>
+									<button class="showhide hideButton2 hidden2">HIDE</button>
+								</div>
+							</div>
+							<div class="hidden2 ticket-data">
+								<div class="sp-quantity">
+									<div class="passenger_line">
+										<div class="passenger_type adult">
+											<h1>Adult<b>(Above 12 Years)</b><span class="w-line"></span></h1>
+										</div>
+										<div class="cost_pto"><span class="cost_per_ticket">149.00</span>&nbsp;INR</div>
+										<div class="total_amt"><span class="total_cost">149.00</span>&nbsp;INR</div>
+
+
+										<!-- Change the `data-field` of buttons and `name` of input field's for multiple plus minus buttons-->
+										<div class="input-group plus-minus-input">
+											<div class="input-group-button right-align">
+												<button type="button" class="button hollow circle" data-quantity="minus2"
+													data-field="quantity2">
+													-
+												</button>
+											</div>
+											<input class="input-group-field" type="number" name="quantity3" value="0">
+											<div class="input-group-button left-align">
+												<button type="button" class="button hollow circle" data-quantity="plus3" data-field="quantity3">
+													+
+												</button>
+											</div>
+										</div>
+										<script>
+											jQuery(document).ready(function () {
+												// This button will increment the value
+												$('[data-quantity="plus3"]').click(function (e) {
+													// Stop acting like a button
+													e.preventDefault();
+													// Get the field name
+													fieldName = $(this).attr('data-field');
+													// Get its current value
+													var currentVal = parseInt($('input[name=' + fieldName + ']').val());
+													// If is not undefined
+													if (!isNaN(currentVal)) {
+														// Increment
+														$('input[name=' + fieldName + ']').val(currentVal + 1);
+													} else {
+														// Otherwise put a 0 there
+														$('input[name=' + fieldName + ']').val(0);
+													}
+												});
+												// This button will decrement the value till 0
+												$('[data-quantity="minus3"]').click(function (e) {
+													// Stop acting like a button
+													e.preventDefault();
+													// Get the field name
+													fieldName = $(this).attr('data-field');
+													// Get its current value
+													var currentVal = parseInt($('input[name=' + fieldName + ']').val());
+													// If it isn't undefined or its greater than 0
+													if (!isNaN(currentVal) && currentVal > 0) {
+														// Decrement one
+														$('input[name=' + fieldName + ']').val(currentVal - 1);
+													} else {
+														// Otherwise put a 0 there
+														$('input[name=' + fieldName + ']').val(0);
+													}
+												});
+											}); 
+										</script>
+									</div>
+								</div>
+
+								<div class="totalcost" id="totalcost_8204">
+									Sub total :
+									<div class="tm"><span class="total_cost">149.00</span>&nbsp;INR</div>
+									<span class="service_tax_message">Plus taxes as applicable.</span>
+								</div>
+								<button name="add_cart" value="Add to cart" type="button" class="showhid2 add-to-cart-class">Add to
+									cart</button>
+							</div>
+
+							<script type="text/javascript">
+								$(function () {
+									$('.showButton2').click(function () {
+										$('.hidden2').show();
+										$('.show2').hide();
+									});
+									$('.hideButton2').click(function () {
+										$('.hidden2').hide();
+										$('.show2').show();
+									});
+								});
+							</script>
+
+						</div>
+
+
+						<a href="step2.php" class="showhid2 showhid3"> CONTINUE TO CUSTOMER DETAILS </a>
+
+					</div>
+
+				</fieldset>
+
+			</div>
+		</div>
+	</div>
+
+
+
+
+
+	<link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+	<!-- <link rel="stylesheet" href="/resources/demos/style.css"> -->
+
+	<!-- <script src="https://code.jquery.com/jquery-1.12.4.js"></script> -->
+	<script>
+		$(function () {
+			$("#datepicker").datepicker({
+				minDate: 0,
+				dateFormat: 'dd-mm-yy'
+			});
+			$("#datepicker").datepicker("setDate", new Date());
+		});
+	</script>
+
+
+	<!-- <script src="vendor/jquery/jquery.min.js"></script> -->
+	<script src="vendor/jquery-validation/dist/jquery.validate.min.js"></script>
+	<script src="vendor/jquery-validation/dist/additional-methods.min.js"></script>
+	<script src="vendor/jquery-steps/jquery.steps.min.js"></script>
+	<script src="vendor/minimalist-picker/dobpicker.js"></script>
+	<script src="vendor/jquery.pwstrength/jquery.pwstrength.js"></script>
+	<script src="js/main.js"></script>
+	<script src="js/rocket-loader.min.js"></script>
+	<script src="js/general.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/axios/0.18.0/axios.min.js"></script>
+	<script>
+
+		axios({
+			method: 'post',
+			url: urlpath + 'GetPriceCardMaster',
+			// headers: { 'Authorization': 'Bearer ' + jwt },
+			data: {
+				ORGANIZATIONCODE: "SHANKU_TEST",
+				ISSUER: 'ISSUERCODE'
+			}
+		})
+			.then(function (response) {
+				console.log(response)
+			})
+			.catch(function (error) {
+				console.log("\nError: " + JSON.stringify(error));
+			});
+
+
+	</script>
+
+</body>
+
+</html>

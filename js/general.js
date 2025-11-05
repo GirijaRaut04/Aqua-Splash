@@ -1,0 +1,1 @@
+var urlpath = "http://43.241.36.118:3002/Park/";
